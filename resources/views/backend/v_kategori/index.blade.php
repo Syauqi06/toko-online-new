@@ -4,7 +4,7 @@
 <div class="row">
     <div class="col-12">
         <a href="{{ route('backend.kategori.create') }}">
-            <button type="button" class="btn btn-primary mb-3">Tambah</button>
+            <button type="button" class="btn btn-primary"><i class="fas fa-plus"></i>Tambah</button>
         </a>
         <div class="card">
             <div class="card-body">
