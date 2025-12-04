@@ -5,6 +5,7 @@ namespace Database\Seeders;
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use App\Models\User;
+use App\Models\Kategori;
 
 class DatabaseSeeder extends Seeder
 {
@@ -28,12 +29,20 @@ class DatabaseSeeder extends Seeder
             'password'=>bcrypt('P@55word'),
         ]);
         User::create([
-            'nama'=>'Mely',
-            'email'=>'mely@gmail.com',
+            'nama'=>'Syauqi',
+            'email'=>'syauqi@gmail.com',
             'role'=>'0',
             'status'=>1,
-            'hp'=>'081282476827',
-            'password'=>bcrypt('P@55word'),
+            'hp'=>'085273939200',
+            'password'=>bcrypt('5yauq1'),
+        ]);
+
+        Kategori::insert([
+            ['nama_kategori' => 'Brownies'],
+            ['nama_kategori' => 'Combro'],
+            ['nama_kategori' => 'Dawet'],
+            ['nama_kategori' => 'Mochi'],
+            ['nama_kategori' => 'Wingko'],
         ]);
     }
 }
